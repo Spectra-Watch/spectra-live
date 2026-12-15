@@ -6,7 +6,7 @@ girls ask any hotel staff about where One Direction is staying"*), and Spectra-L
 listens to the video and notifies you the moment it happens. Every notification is grounded in an
 evidence clip.
 
-This repository is the installable demo of the NAACL system demonstration paper
+This repository is the installable demo of the paper
 *Spectra-Live: Audiovisual Decision Modeling for Efficient Proactive Omnimodal Assistance*.
 
 | | |
