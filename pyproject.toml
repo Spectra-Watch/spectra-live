@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectra-live"
+version = "1.0.0"
+description = "Spectra-Live: a local audio-visual monitoring assistant (Spectra-30B-A3B gate + Gemini verifier)"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.6",
+    "torchvision",
+    "transformers==5.24.1",
+    "accelerate>=1.0",
+    "peft>=0.15",
+    "huggingface_hub>=0.30",
+    "av>=12",
+    "numpy",
+    "pillow",
+    "librosa",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "python-multipart",
+    "pydantic>=2.6",
+    "pyyaml",
+    "filelock",
+    "google-genai>=1.0",
+]
+
+[project.scripts]
+spectra-live = "spectra_live.cli:main"
+
+[tool.setuptools]
+packages = ["spectra_live"]
+
+[tool.setuptools.package-data]
+spectra_live = ["prices.yaml", "static/**/*"]

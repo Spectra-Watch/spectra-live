@@ -1,0 +1,35 @@
+# Published Gemini API list prices (USD per 1M tokens), used to estimate and cap spend.
+# Models not listed here are charged at the pre-call estimate against the spend cap.
+pricing_version: "2026-12-03"
+currency: USD
+models:
+  gemini-3.8-flash:
+    provider: gemini
+    source: https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash
+    input:
+      text: 0.75
+      image: 0.75
+      video: 0.75
+      audio: 0.75
+    cached_input:
+      text: 0.075
+      image: 0.075
+      video: 0.075
+      audio: 0.075
+    output:
+      text: 3.75
+  gemini-3.6-flash:
+    provider: gemini
+    source: https://ai.google.dev/gemini-api/docs/pricing#gemini-3.6-flash
+    input:
+      text: 0.75
+      image: 0.75
+      video: 0.75
+      audio: 0.75
+    cached_input:
+      text: 0.075
+      image: 0.075
+      video: 0.075
+      audio: 0.075
+    output:
+      text: 3.75
