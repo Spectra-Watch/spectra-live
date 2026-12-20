@@ -12,7 +12,8 @@ This repository is the installable demo of the paper
 | | |
 |---|---|
 | Project page | https://spectra-watch.github.io |
-| Recorded showcase (no install needed) | https://huggingface.co/spaces/puneetUMD/Spectra-Watch |
+| Demo Video | https://youtu.be/GhABTu6O_cA |
+| Demo Page (no install needed) | https://huggingface.co/spaces/puneetUMD/Spectra-Watch |
 | Model | [`puneetUMD/Spectra-30B-A3B`](https://huggingface.co/puneetUMD/Spectra-30B-A3B) |
 | Benchmark | [`puneetUMD/OmniDecisionBench`](https://huggingface.co/datasets/puneetUMD/OmniDecisionBench) |
 
